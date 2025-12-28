@@ -1,0 +1,8 @@
+
+{
+  "name": "Velocity 3D Transport",
+  "description": "A high-end mobile-only 3D transport booking experience featuring low-poly interactions and smooth Framer Motion transitions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
